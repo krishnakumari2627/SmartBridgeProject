@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result - Smart Lender</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="result-container">
+
+    <h1>Loan Approval Prediction</h1>
+
+    <h2>{{ result }}</h2>
+
+    <a href="{{ url_for('predict') }}">
+        <button>Make Another Prediction</button>
+    </a>
+
+    <a href="{{ url_for('home') }}">
+        <button>Back to Home</button>
+    </a>
+
+</div>
+
+</body>
+</html>

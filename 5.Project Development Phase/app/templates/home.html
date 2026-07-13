@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Lender</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="home-container">
+        <h1>Smart Lender</h1>
+        <h2>Loan Approval Prediction System</h2>
+
+        <p>
+            This application uses Machine Learning to predict
+            whether a loan application will be approved or not.
+        </p>
+
+        <a href="{{ url_for('predict') }}">
+            <button>Predict Loan Approval</button>
+        </a>
+    </div>
+</body>
+</html>
